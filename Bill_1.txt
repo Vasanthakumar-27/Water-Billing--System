@@ -1,0 +1,22 @@
+===========================================
+         WATER BILLING STATEMENT           
+===========================================
+
+Customer ID      : 1
+Customer Name    : vasanth
+Billing Month    : jan
+
+-------------------------------------------
+Previous Reading : 0
+Current Reading  : 100
+Units Consumed   : 100
+Rate per Unit    : ₹5.0
+-------------------------------------------
+
+Total Amount     : ₹500.0
+Status           : APPROVED
+
+Meter Photo      : V:\Download\WaterBillingSystem (java)\meter_photos\1_1765292228189_Screenshot 2025-12-09 182305.png
+===========================================
+         Thank you for your payment!       
+===========================================

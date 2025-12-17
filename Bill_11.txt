@@ -1,0 +1,18 @@
+════════════════════════════════════════
+        WATER BILL RECEIPT
+════════════════════════════════════════
+
+Bill ID:           11
+Username:          vasanth
+Month:             feb
+Previous Reading:  250.00 units
+Current Reading:   300.00 units
+Consumption:       50.00 units
+Rate per Unit:     ₹5.00
+Total Amount:      ₹250.00
+Status:            APPROVED
+Date:              2025-12-14 02:04:55
+
+════════════════════════════════════════
+Thank you for your payment!
+════════════════════════════════════════
